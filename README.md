@@ -1,2 +1,2 @@
 # Git-Github-Demo
-This is th Demo Class of Git and Github
+This is th Demo Class of Git and Github.
